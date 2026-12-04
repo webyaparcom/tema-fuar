@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1760,7 +1761,7 @@
       "name": "Değer Genişleyen — üzerine gelince açılan dikey paneller",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2884,7 +2885,7 @@
       "local": "body",
       "desing": {
         "img": "ajans-ekip-masa.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Etkinlik Sahnesi",
@@ -3134,7 +3135,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Etkinlik bilgilerinizi forma yazın; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Write your event details in the form; we reply within two business days. No data is stored on this demo site.",
+          "ar": "اكتب تفاصيل فعاليتك في النموذج؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420200103",
@@ -3282,7 +3287,91 @@
         "seritBg": "var(--mx-site-primary, #b45309)",
         "seritText": "var(--mx-site-primary-contrast, #ffffff)",
         "bgcolor": "var(--mx-site-bg, #fbfaf7)",
-        "color": "var(--mx-site-text, #1d1b18)"
+        "color": "var(--mx-site-text, #1d1b18)",
+        "stil": "koyu",
+        "nlShow": true,
+        "nlGonderim": "mailto",
+        "about": {
+          "tr": "Etkinlik Sahnesi demo temadır; içerik kurgusaldır.",
+          "en": "Etkinlik Sahnesi is a demo theme; the content is fictional.",
+          "ar": "قالب عرض تجريبي (Etkinlik Sahnesi)؛ المحتوى افتراضي."
+        },
+        "address": {
+          "tr": "Sahne Meydanı No: 2, Şahinbey, Gaziantep (kurgusal adres)",
+          "en": "2 Stage Square, Sahinbey, Gaziantep (fictional address)",
+          "ar": "ساحة المسرح رقم 2، شاهين بي، غازي عنتاب (عنوان افتراضي)"
+        },
+        "phone": "+90 342 020 01 03",
+        "email": "sahne@etkinlik.example",
+        "legal": [
+          {
+            "name": {
+              "tr": "KVKK",
+              "en": "Privacy (KVKK)",
+              "ar": "حماية البيانات"
+            },
+            "href": "kisiselveriler"
+          },
+          {
+            "name": {
+              "tr": "Gizlilik",
+              "en": "Privacy policy",
+              "ar": "سياسة الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "name": {
+              "tr": "Yasal uyarı",
+              "en": "Legal notice",
+              "ar": "إشعار قانوني"
+            },
+            "href": "yasaluyari"
+          }
+        ],
+        "nlTitle": {
+          "tr": "Haberdar olun",
+          "en": "Stay informed",
+          "ar": "ابقَ على اطلاع"
+        },
+        "nlText": {
+          "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
+        "nlKvkk": {
+          "tr": "E-postanız yalnızca duyuru göndermek için kullanılır; dilediğiniz an listeden çıkabilirsiniz.",
+          "en": "Your e-mail is used only to send announcements; you can leave the list at any time.",
+          "ar": "يُستخدم بريدك الإلكتروني لإرسال الإعلانات فقط، ويمكنك إلغاء الاشتراك في أي وقت."
+        },
+        "services": [
+          {
+            "name": {
+              "tr": "Hizmetlerimiz",
+              "en": "Our services",
+              "ar": "خدماتنا"
+            },
+            "href": "hizmetler"
+          },
+          {
+            "name": {
+              "tr": "Hakkımızda",
+              "en": "About us",
+              "ar": "من نحن"
+            },
+            "href": "hakkimizda"
+          },
+          {
+            "name": {
+              "tr": "Referanslar",
+              "en": "References",
+              "ar": "المرجعيات"
+            },
+            "href": "referanslar"
+          }
+        ],
+        "hours": [],
+        "radius": "12px"
       },
       "data": [],
       "veri": {
